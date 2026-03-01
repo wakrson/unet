@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77", "wheel", "setuptools-scm>=8"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unet"
+description = "U-Net segmentation utilities"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Mark Robinson", email = "wakrson@gmail.com" }]
+license = "MIT"  # SPDX expression
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+dependencies = []
+dynamic = ["version"]  # setuptools-scm will provide version from git tags
+
+[project.urls]
+Homepage = "https://github.com/your-user-or-org/unet"
+Repository = "https://github.com/your-user-or-org/unet"
+Issues = "https://github.com/your-user-or-org/unet/issues"
+
+[project.scripts]
+train = "unet.train:main"
+
+# Keep only the 'unet' package; avoid accidentally packaging 'runs', 'cityscapes', etc.
+[tool.setuptools.packages.find]
+include = ["unet*"]
+exclude = ["runs*", "cityscapes*", "data*", "notebooks*", "scripts*"]
+
+[tool.setuptools_scm]
+version_scheme = "guess-next-dev"
+local_scheme = "node-and-date"
+fallback_version = "0.0.0"

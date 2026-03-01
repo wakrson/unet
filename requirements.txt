@@ -1,0 +1,25 @@
+cv2-enumerate-cameras
+numpy
+pillow
+opencv-python
+matplotlib
+scipy
+distinctipy
+tqdm
+pyyaml
+tensorboard
+gdown
+torch==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cu128
+torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+ftfy
+regex
+onnx
+onnxruntime
+scikit-image
+cupy-cuda12x
+pycocotools
+setuptools
+wheel
+onnxscript
+netron

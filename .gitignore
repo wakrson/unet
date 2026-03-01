@@ -1,0 +1,11 @@
+cityscapes/*
+datasets/*
+!datasets/.gitkeep
+runs/
+*.pth
+*.pt
+unet.egg-info
+unet/__pycache__
+.vscode
+.venv/
+checkpoints/
